@@ -1,0 +1,47 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: chris-a1-cluster-capstone
+  region: us-west-2
+  tags:
+    project: aws
+    team: a1
+    env: training
+
+vpc:
+  id: vpc-01fdbf902973df464
+  securityGroup: sg-0b21c10a67d514bac
+  subnets:
+    public:
+      us-west-2a:
+        id: subnet-07cf1dacef828105a
+      us-west-2b:
+        id: subnet-0e9cceb07e96a3cd3
+    private:
+      us-west-2a:
+        id: subnet-04d90a111145685d6
+      us-west-2b:
+        id: subnet-0cf3f0eb1d41da3d2
+
+iam:
+  serviceRoleARN: arn:aws:iam::163125487384:role/chris-a1-iamrole-capstone
+
+managedNodeGroups:
+  - name: chris-a1-nodegroup-capstone
+    instanceTypes: ["t3.medium", "t3.large", "t3.xlarge"]
+    spot: true
+    minSize: 1
+    maxSize: 3
+    desiredCapacity: 2
+    privateNetworking: true
+    subnets:
+      - subnet-04d90a111145685d6
+      - subnet-0cf3f0eb1d41da3d2
+    iam:
+      instanceRoleARN: arn:aws:iam::163125487384:role/chris-a1-noderole-capstone
+    tags:
+      Name: chris-a1-nodegroup-capstone
+      project: aws
+      team: a1
+      env: training

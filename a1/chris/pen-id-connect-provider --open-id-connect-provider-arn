@@ -1,0 +1,100 @@
+{
+    "OpenIDConnectProviderList": [
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/07884BA3A9DA4A0587E78F73C0D4A117"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/159369DD5BEFDC4E14D23FCD4F75F194"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/18CF5407C5FD895A313C215C488B14FD"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/3080EFA4BBDEA80FF0BF0517B76EDB9B"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/3448A1369C383E152A37E9145A368FED"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/3C48EC81C8050CF84234B0D358CA29B6"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/42D3BD11CA592341496D6A555D2E591B"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/63B47A1BC1F090D5904609FBAFBC5503"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/65DC6D73B069625B7A84DB7C863E3AC3"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/7D7B4D1F182E42161DBDFA20BCDC23BB"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/7FFD62757C0D7DB4C30322018806085B"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/8B3FE7CEE8511DCF95970073C77E1B20"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/8D5C3D5F9C3257E39FEF40C0EED01969"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/908748C58B272C5B7D8BB114C85CF6C4"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/93BD1DEA20D35E89AC04747E6EF10DB4"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/A0D7C3926CFAB56BFE01B46F449E215A"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/A1CDB7E22A0A2BE1677412C95612755F"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/AC10A9F89CFA21AD4D3F6D130571DAB3"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/AE35F094BDD87B64236F4B96AF53A81B"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/B2D0B8D87C742808AC2211A635F3278E"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/B6E92418E547CF2900F84D3F3FD101A4"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/B91F8EDF1DAC6E7C1F8A1A61CC257267"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/BAF000B5CC76FD07843A7794547B57D5"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/C21167D44D8A19C4458586E94F39D2C2"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/C77D8A1733A4B889E64E3ADB5D6F74B6"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/CBF4161A88D0F1E400ABAD31866D71B6"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/DA0B4D5C7E7CBC233D9C2BE56A3878DC"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/E568EAE293E1A7D880CBA51B0864C0D5"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/EA982567C8A46DEE6A72000E912136C4"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/F6F5FB2388E0EFDD0D4B548A0E74281B"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/oidc.eks.us-west-2.amazonaws.com/id/F8D53F1418063A22439CCAFA3F4CC953"
+        },
+        {
+            "Arn": "arn:aws:iam::163125487384:oidc-provider/token.actions.githubusercontent.com"
+        }
+    ]
+}

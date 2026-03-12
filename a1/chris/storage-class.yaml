@@ -1,0 +1,14 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: chris-a1-sc-capstone
+  labels:
+    name: chris-a1-sc-capstone
+    project: aws
+    team: a1
+    env: training
+provisioner: ebs.csi.aws.com
+parameters:
+  type: gp3
+volumeBindingMode: WaitForFirstConsumer
+reclaimPolicy: Delete

@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: chris-a1-namespace-capstone
+  labels:
+    name: chris-a1-namespace-capstone
+    project: aws
+    team: a1
+    env: training
